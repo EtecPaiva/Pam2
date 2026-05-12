@@ -3,7 +3,7 @@ import { StyleSheet } from "react-native";
 export default StyleSheet.create({
   container: {
     marginBottom: 16,
-    backgroundColor: "#fff",
+    backgroundColor: "#d5dfff",
     borderRadius: 8,
     padding: 8
   },

@@ -1,11 +1,11 @@
 import { StyleSheet } from "react-native";
 
 const COLORS = {
-  background: "#f9fafb",
-  surface: "#ffffff",
+  background: "#d5dfff",
+  surface: "#d4bfff",
   textPrimary: "#111827",
   textSecondary: "#6b7280",
-  chipBg: "#e5e7eb",
+  chipBg: "#fadfff",
   chipText: "#374151",
   badgeStatusBg: "#d1fae5",
   badgeStatusText: "#065f46",
